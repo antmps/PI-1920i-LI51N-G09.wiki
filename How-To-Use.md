@@ -1,0 +1,1 @@
+Instruções de todos os passos prévios que é necessário realizar para correr aplicação e os respetivos testes
