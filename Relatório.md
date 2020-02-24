@@ -2,7 +2,7 @@
 
 A aplicação CIBORG é uma aplicação web que nos permite efectuar a pesquisa de informação sobre jogos de tabuleiro tendo como fonte de informação a API Board Game Atlas. Para além da pesquisa é possível organizar os jogos por grupos sendo para tal utilizada uma base de dados local ElasticSearch. Os grupos são criados por cada utilizador e como tal os utilizadores apenas tem acesso aos grupos por si criados, sendo isto assegurado através de um sistema de login.
 
-## Estrutura – Servidor
+### Estrutura – Servidor
 
 A aplicação é iniciada a partir do servidor e é nesta parte que toda a informação é obtida, seja informação vinda da API ou informação vinda da base de dados local. 
 
@@ -19,7 +19,7 @@ Em auth-service é feito os pedidos de registo e obtenção de informação na b
 O servidor também inicia toda a estrutura referente ao lado do cliente que é explicada abaixo.
 
 
-## Estrutura – Cliente
+### Estrutura – Cliente
 
 A estrutura do cliente é iniciada em entry onde o processo do cliente é iniciado. Aqui é carregado toda a parte visual da página utilizando o módulo bootstrap, o ficheiro css da aplicação, os templates referentes às várias páginas da aplicação bem como imagens. 
 Neste módulo é tratado toda a lógica da página do cliente sendo que a partir de hashes presentes na página inicial, a página é reconstruída conforme o que utilizador pretender visualizar e tendo em conta os botões criados na página inicial. Todas as páginas acabam por utilizar esta restruturação da parte visual através de hashes em vez de âncoras.
