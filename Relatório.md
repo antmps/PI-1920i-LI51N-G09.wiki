@@ -12,6 +12,7 @@
  O módulo ciborg-services serve como um ponto de junção de dados e gestão dos pedidos, pois é aqui que os pedidos são encaminhados para a base de dados ou para API Board Game Atlas. 
 Este módulo encontra-se ligado a outros dois módulos de onde obtém a informação, board-games-data referente à informação que obtida através da API Board Games Atlas e ciborg-db referente à informação da base de dados local.
 Os módulos ciborg-db e board-games-data servem para efectuar os pedidos às bases de dados. Os pedidos são efectuados utilizando Promises, através da importação do módulo npm referente.
+
  
  Para além da obtenção da informação o servidor também efectua a gestão de autenticação dos utilizadores.
 O módulo auth-web-api efectua esta gestão utilizando o módulo npm passport. Aqui é gerido as sessões dos utilizadores, o acesso e saída e o registo de utilizadores. Este módulo tem efectua o registo das rotas referentes à autenticação no router que lhe é passado pelo servidor. Para além do router também recebe uma instância de auth-service e do módulo npm express.
