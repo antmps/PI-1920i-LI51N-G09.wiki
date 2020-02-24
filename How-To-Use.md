@@ -5,7 +5,7 @@ Deverá instalar a base de dados Elastic Search e na mesma correr os comandos ab
 
 Com a base de dados instalada deverá descarregar a aplicação através da página do github. Poderá fazer clone com o comando abaixo
 
-* git clone https://github.com/antmps/PI-1920i-LI51N-G09.git
+* `git clone https://github.com/antmps/PI-1920i-LI51N-G09.git`
 
 Na pasta da aplicação deverá fazer a instalação dos módulos npm utilizando o comando abaixo.
 
