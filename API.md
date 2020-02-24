@@ -55,7 +55,7 @@ The following sections describe each API endpoint.
         {
           "id": 1,
           "name": "game1",
-          "description": "description of game 1"
+          "description": "description of game 1",
           "games": [  
             {
               ...
