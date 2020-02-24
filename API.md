@@ -189,7 +189,7 @@ The following sections describe each API endpoint.
      ```json
         {
           "error": "Bad request",
-          "errorDetail": "Parameter x error"
+          "errorDetail": "Parameter x error",
           "uri": "/groups/1"
         }
      ```
@@ -234,7 +234,7 @@ The following sections describe each API endpoint.
      ```json
         {
           "error": "Bad request",
-          "errorDetail": "Parameter x error"
+          "errorDetail": "Parameter x error",
           "uri": "/groups/1"
         }
      ```
