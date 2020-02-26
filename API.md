@@ -56,11 +56,7 @@ The following sections describe each API endpoint.
           "id": 1,
           "name": "game1",
           "description": "description of game 1",
-          "games": [  
-            {
-              ...
-            }
-          ]
+          ...
         }
     ```
 
@@ -96,12 +92,14 @@ The following sections describe each API endpoint.
           {
             "id": 1,
             "name": "group1",
-            "description": "description of group 1"
+            "description": "description of group 1",
+            ...
           },
           {
             "id": 2,
             "name": "group2",
-            "description": "description of group 2"
+            "description": "description of group 2",
+            ...
           },
           ...
         ]
@@ -127,7 +125,7 @@ The following sections describe each API endpoint.
  
     ```json
         {
-          "id": 1,
+          "username": username,
           "name": "group1",
           "description": "description of group 1",
           "games": [  
@@ -255,12 +253,17 @@ The following sections describe each API endpoint.
 
 - Request:
   - Method: PUT
-  - Path: /groups/:groupId/games/:gameId
+  - Path: /groups/:groupId/games
     - Path parameters:
       - groupId - group id
-      - gameId - game id
   - Content-Type: application/json
-  - Body: none
+  - Body:
+```json
+  {
+    "gameId":1
+  }
+
+```
 
 - Response:
   - Success:
