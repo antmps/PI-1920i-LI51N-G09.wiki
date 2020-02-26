@@ -343,7 +343,7 @@ The following sections describe each API endpoint.
 
 - Request:
   - Method: GET
-  - Path: /groups/:groupId/games/:min&:max
+  - Path: /groups/:groupId/games?min=:min&max=:max
     - Path parameters:
       - groupId - group id
       - min - minimum duration
