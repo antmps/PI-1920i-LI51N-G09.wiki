@@ -6,7 +6,7 @@
 
  A aplicação é iniciada a partir do servidor e é nesta parte que toda a informação é obtida, seja informação vinda da _API_ ou informação vinda da base de dados local. 
 
- O servidor, iniciado em ciborg-server, recebe a informação da _API _da aplicação, _ciborg-web-api_. Para tal é passada a este módulo uma instância do router do módulo de express que é importado.
+ O servidor, iniciado em ciborg-server, recebe a informação da _API_ da aplicação, _ciborg-web-api_. Para tal é passada a este módulo uma instância do router do módulo de express que é importado.
  Em _ciborg-web-api_ são mapeadas as rotas no router que lhe é passado. As rotas estão ligadas às várias funções que se encontram neste módulo que efectuam os pedidos ao módulo ciborg-services. As respostas são tratadas em _ciborg-web-api_, quer sejam respostas em que o pedido tenha sido efectuado com sucesso ou insucesso.
 
  O módulo _ciborg-services_ serve como um ponto de junção de dados e gestão dos pedidos, pois é aqui que os pedidos são encaminhados para a base de dados ou para _API_ **Board Game Atlas**. 
