@@ -1,6 +1,6 @@
 # Estrutura
 
- A aplicação **CIBORG **é uma aplicação web que nos permite efectuar a pesquisa de informação sobre jogos de tabuleiro tendo como fonte de informação a _API_ **Board Game Atlas**. Para além da pesquisa é possível organizar os jogos por grupos sendo para tal utilizada uma base de dados local _ElasticSearch_. Os grupos são criados por cada utilizador e como tal os utilizadores apenas tem acesso aos grupos por si criados, sendo isto assegurado através de um sistema de login.
+ A aplicação **CIBORG** é uma aplicação web que nos permite efectuar a pesquisa de informação sobre jogos de tabuleiro tendo como fonte de informação a _API_ **Board Game Atlas**. Para além da pesquisa é possível organizar os jogos por grupos sendo para tal utilizada uma base de dados local _ElasticSearch_. Os grupos são criados por cada utilizador e como tal os utilizadores apenas tem acesso aos grupos por si criados, sendo isto assegurado através de um sistema de login.
 
 ### Estrutura – Servidor
 
