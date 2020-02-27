@@ -18,20 +18,8 @@ Para correr a aplicação deverá correr o comando abaixo
 
 Se pretender popular a base de dados para usar alguns testes, deverá correr os seguintes comandos com o servidor/ aplicação a correr
 
-* `curl -H "Content-Type: application/json" -X POST -d "{\"username\":\"bob\",\"password\":\"123\"}" http://localhost:8080/api/auth/signup`
+* `curl -H "Content-Type: application/json" -X POST -d "{\"username\":\"bob\",\"password\":\"123\"}" http://localhost:9200/users/_doc`
 
-* `curl -H "Content-Type: application/json" -X POST -d "{\"username\":\"max\",\"password\":\"456\"}" http://localhost:8080/api/auth/signup`
+* `curl -H "Content-Type: application/json" -X POST -d  "{\"username\": \"bob\",\"name\": \"g1\",\"description\": \"group1\",\"games\": [{\"id\": \"kPDxpJZ8PD\",\"name\": \"Spirit Island\",\"min_playtime\": 60,\"max_playtime\": 120},{\"id\": \"RLlDWHh7hR\",\"name\": \"Gloomhaven\", \"min_playtime\": 60,\"max_playtime\": 150}]}" http://localhost:9200/groups/_doc`
 
-* `curl -H "Content-Type: application/json" -X POST -d "{\"username\":\"bob\",\"password\":\"123\"}" http://localhost:8080/api/auth/login`
-
-* `curl -H "Content-Type: application/json" -X POST -d "{\"name\":\"group1\",\"description\":\"desc of group1\"}" http://localhost:8080/api/groups`
-
-* `curl -H "Content-Type: application/json" -X POST -d "{\"name\":\"group2\",\"description\":\"desc of group2\"}" http://localhost:8080/api/groups`
-
-* `curl -H "Content-Type: application/json" -X POST -d "{\"username\":\"bob\",\"password\":\"123\"}" http://localhost:8080/api/auth/logout`
-
-* `curl -H "Content-Type: application/json" -X POST -d "{\"username\":\"max\",\"password\":\"456\"}" http://localhost:8080/api/auth/login`
-
-* `curl -H "Content-Type: application/json" -X POST -d "{\"name\":\"group1\",\"description\":\"desc of group1\"}" http://localhost:8080/api/groups`
-
-* `curl -H "Content-Type: application/json" -X POST -d "{\"name\":\"group2\",\"description\":\"desc of group2\"}" http://localhost:8080/api/groups`
+* `curl -H "Content-Type: application/json" -X POST -d "{\"username\":\"bob\",\"name\":\"g2\",\"description\": \"group2\",\"games\":[{\"id\":\"yqR4PtpO8X\",\"name\":\"Scythe\",\"min_playtime\":90,\"max_playtime\":120},{\"id\":\"6FmFeux5xH\",\"name\":\"Pandemic\",\"min_playtime\":45,\"max_playtime\":60},{\"id\":\"TAAifFP590\", \"name\":\"Root\",\"min_playtime\":60,\"max_playtime\":90}]}" http://localhost:9200/groups/_doc`
