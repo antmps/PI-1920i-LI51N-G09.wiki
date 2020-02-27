@@ -16,7 +16,7 @@ Para correr a aplicação deverá correr o comando abaixo
 * `npm run -script build&npm start`
 
 
-Se pretender popular a base de dados para usar alguns testes, deverá correr os seguintes comandos com o servidor/ aplicação a correr
+Se pretender popular a base de dados para usar alguns testes, deverá correr os seguintes comandos com a base de dados ligada
 
 * `curl -H "Content-Type: application/json" -X POST -d "{\"username\":\"bob\",\"password\":\"123\"}" http://localhost:9200/users/_doc`
 
