@@ -18,4 +18,20 @@ Para correr a aplicação deverá correr o comando abaixo
 
 Se pretender popular a base de dados para usar alguns testes, deverá correr os seguintes comandos com o servidor/ aplicação a correr
 
-* `curl -H "Content-Type: application/json" -X POST -d "{"username":"bob","password":"123"}" http://localhost:8080/api/auth/signup`
+* `curl -H "Content-Type: application/json" -X POST -d "{\"username\":\"bob\",\"password\":\"123\"}" http://localhost:8080/api/auth/signup`
+
+* `curl -H "Content-Type: application/json" -X POST -d "{\"username\":\"max\",\"password\":\"456\"}" http://localhost:8080/api/auth/signup`
+
+* `curl -H "Content-Type: application/json" -X POST -d "{\"username\":\"bob\",\"password\":\"123\"}" http://localhost:8080/api/auth/login`
+
+* `curl -H "Content-Type: application/json" -X POST -d "{\"name\":\"group1\",\"description\":\"desc of group1\"}" http://localhost:8080/api/groups`
+
+* `curl -H "Content-Type: application/json" -X POST -d "{\"name\":\"group2\",\"description\":\"desc of group2\"}" http://localhost:8080/api/groups`
+
+* `curl -H "Content-Type: application/json" -X POST -d "{\"username\":\"bob\",\"password\":\"123\"}" http://localhost:8080/api/auth/logout`
+
+* `curl -H "Content-Type: application/json" -X POST -d "{\"username\":\"max\",\"password\":\"456\"}" http://localhost:8080/api/auth/login`
+
+* `curl -H "Content-Type: application/json" -X POST -d "{\"name\":\"group1\",\"description\":\"desc of group1\"}" http://localhost:8080/api/groups`
+
+* `curl -H "Content-Type: application/json" -X POST -d "{\"name\":\"group2\",\"description\":\"desc of group2\"}" http://localhost:8080/api/groups`
