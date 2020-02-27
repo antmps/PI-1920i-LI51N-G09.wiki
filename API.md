@@ -66,8 +66,7 @@ The following sections describe each API endpoint.
      - Body:
      ```json
        {
-         "error": "Resource not found" ,
-         "uri": "/games/game1"
+         "error": "Resource not found"
        }
      ```
 
@@ -142,8 +141,7 @@ The following sections describe each API endpoint.
      - Body:
      ```json
        {
-         "error": "Resource not found" ,
-         "uri": "/groups/1"
+         "error": "Resource not found"
        }
      ```
 
@@ -187,8 +185,7 @@ The following sections describe each API endpoint.
      ```json
         {
           "error": "Bad request",
-          "errorDetail": "Parameter x error",
-          "uri": "/groups/1"
+          "errorDetail": "Parameter x error"
         }
      ```
 ---
@@ -232,8 +229,7 @@ The following sections describe each API endpoint.
      ```json
         {
           "error": "Bad request",
-          "errorDetail": "Parameter x error",
-          "uri": "/groups/1"
+          "errorDetail": "Parameter x error"
         }
      ```
   - Status Code: 404 Not Found
@@ -241,8 +237,7 @@ The following sections describe each API endpoint.
      - Body:
      ```json
        {
-         "error": "Resource not found" ,
-         "uri": "/groups/2"
+         "error": "Resource not found"
        }
      ```
 
@@ -273,8 +268,7 @@ The following sections describe each API endpoint.
  
     ```json
       {
-        "status" : "Group updated" ,
-        "uri": "/groups/1/games/1 "
+        "status" : "Group updated" 
       }
     ```
 
@@ -286,8 +280,7 @@ The following sections describe each API endpoint.
      ```json
         {
           "error": "Bad request",
-          "errorDetail": "Parameter x error",
-          "uri": "/groups/1/games/1"
+          "errorDetail": "Parameter x error"
         }
      ```
   - Status Code: 404 Not Found
@@ -295,8 +288,7 @@ The following sections describe each API endpoint.
      - Body:
      ```json
        {
-         "error": "Resource not found" ,
-         "uri": "/groups/1/games/1"
+         "error": "Resource not found"
        }
      ```
 ---
@@ -321,8 +313,7 @@ The following sections describe each API endpoint.
  
     ```json
       {
-        "status" : "Game removed",
-        "uri": "/groups/1/games/1"
+        "status" : "Game removed"
       }
     ```
 
@@ -332,8 +323,7 @@ The following sections describe each API endpoint.
      - Body:
      ```json
        {
-         "error": "Resource not found" ,
-         "uri": "/groups/1/games/1"
+         "error": "Resource not found"
        }
      ```
   
@@ -383,8 +373,7 @@ The following sections describe each API endpoint.
     - Body:
      ```json
        {
-         "error": "Resource not found" ,
-         "uri": "/groups/1"
+         "error": "Resource not found"
        }
      ```
 ---
