@@ -14,3 +14,8 @@ Na pasta da aplicação deverá fazer a instalação dos módulos npm utilizando
 Para correr a aplicação deverá correr o comando abaixo
 
 * `npm run -script build&npm start`
+
+
+Se pretender popular a base de dados para usar alguns testes, deverá correr os seguintes comandos com o servidor/ aplicação a correr
+
+* `curl -H "Content-Type: application/json" -X POST -d "{"username":"bob","password":"123"}" http://localhost:8080/api/auth/signup`
