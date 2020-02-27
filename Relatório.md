@@ -11,7 +11,7 @@
 
  O módulo _ciborg-services_ serve como um ponto de junção de dados e gestão dos pedidos, pois é aqui que os pedidos são encaminhados para a base de dados ou para _API_ **Board Game Atlas**. 
 Este módulo encontra-se ligado a outros dois módulos de onde obtém a informação, _board-games-data_ referente à informação que obtida através da _API_ **Board Games Atlas** e _ciborg-db_ referente à informação da base de dados local.
-Os módulos _ciborg-db_ e _board-games-data_ servem para efectuar os pedidos às bases de dados. Os pedidos são efectuados utilizando _Promises_, através da importação do módulo _npm _referente.
+Os módulos _ciborg-db_ e _board-games-data_ servem para efectuar os pedidos às bases de dados. Os pedidos são efectuados utilizando _Promises_, através da importação do módulo _npm_ referente.
 
  
  Para além da obtenção da informação o servidor também efectua a gestão de autenticação dos utilizadores.
@@ -23,7 +23,7 @@ O servidor também inicia toda a estrutura referente ao lado do cliente que é e
 
 ### Estrutura – Cliente
 
- A estrutura do cliente é iniciada em _entry _onde o processo do cliente é iniciado. Aqui é carregado toda a parte visual da página utilizando o módulo _bootstrap_, o ficheiro _css _da aplicação, os _templates _referentes às várias páginas da aplicação bem como imagens. 
+ A estrutura do cliente é iniciada em _entry _onde o processo do cliente é iniciado. Aqui é carregado toda a parte visual da página utilizando o módulo _bootstrap_, o ficheiro _css_ da aplicação, os _templates_ referentes às várias páginas da aplicação bem como imagens. 
 Neste módulo é tratado toda a lógica da página do cliente sendo que a partir de hashes presentes na página inicial, a página é reconstruída conforme o que utilizador pretender visualizar e tendo em conta os botões criados na página inicial. Todas as páginas acabam por utilizar esta restruturação da parte visual através de hashes em vez de âncoras.
-Este módulo utiliza ainda os módulos _games-data_ e _groups-data_ para obtenção de alguns dados directamente da _API **_Ciborg**. É utilizado aqui também os vários _handlers _criados, _games _que efectua a gestão de páginas que sejam sobre jogos, e groups que faz gestão das páginas de grupos. Os _handlers __login _e _logout _efectuam o tratamento dos pedidos de autenticação ao servidor tanto para acesso como para saída.
-Nos módulos de acesso a dados que _entry _também utiliza, é efectuado os pedidos de dados ao servidor e passada a informação a _entry _conforme necessário.
+Este módulo utiliza ainda os módulos _games-data_ e _groups-data_ para obtenção de alguns dados directamente da _API_ **Ciborg**. É utilizado aqui também os vários _handlers_ criados, _games_ que efectua a gestão de páginas que sejam sobre jogos, e groups que faz gestão das páginas de grupos. Os _handlers_ _login_ e _logout_ efectuam o tratamento dos pedidos de autenticação ao servidor tanto para acesso como para saída.
+Nos módulos de acesso a dados que _entry_ também utiliza, é efectuado os pedidos de dados ao servidor e passada a informação a _entry_ conforme necessário.
