@@ -23,7 +23,11 @@ O servidor também inicia toda a estrutura referente ao lado do cliente que é e
 
 ### Estrutura – Cliente
 
- A estrutura do cliente é iniciada em _entry _onde o processo do cliente é iniciado. Aqui é carregado toda a parte visual da página utilizando o módulo _bootstrap_, o ficheiro _css_ da aplicação, os _templates_ referentes às várias páginas da aplicação bem como imagens. 
+ A estrutura do cliente é iniciada em _entry_ onde o processo do cliente é iniciado. Aqui é carregado toda a parte visual da página utilizando o módulo _bootstrap_, o ficheiro _css_ da aplicação, os _templates_ referentes às várias páginas da aplicação bem como imagens. 
+
 Neste módulo é tratado toda a lógica da página do cliente sendo que a partir de hashes presentes na página inicial, a página é reconstruída conforme o que utilizador pretender visualizar e tendo em conta os botões criados na página inicial. Todas as páginas acabam por utilizar esta restruturação da parte visual através de hashes em vez de âncoras.
+
+
 Este módulo utiliza ainda os módulos _games-data_ e _groups-data_ para obtenção de alguns dados directamente da _API_ **Ciborg**. É utilizado aqui também os vários _handlers_ criados, _games_ que efectua a gestão de páginas que sejam sobre jogos, e groups que faz gestão das páginas de grupos. Os _handlers_ _login_ e _logout_ efectuam o tratamento dos pedidos de autenticação ao servidor tanto para acesso como para saída.
+
 Nos módulos de acesso a dados que _entry_ também utiliza, é efectuado os pedidos de dados ao servidor e passada a informação a _entry_ conforme necessário.
